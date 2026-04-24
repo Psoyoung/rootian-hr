@@ -1,0 +1,23 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.eclipse/
+.settings/
+.project
+.classpath
+
+# Logs
+*.log
+logs/
+
+# Local config (contains DB credentials)
+src/main/resources/application-local.yml
+
+# OMC session files
+.omc
+.claude
+dosc/
